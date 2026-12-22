@@ -3,7 +3,7 @@ export const clinicInfo = {
   tagline: "Restore Movement. Relieve Pain. Reclaim Your Life.",
   description:
     "A modern physiotherapy and rehabilitation center dedicated to evidence-based pain relief, post-surgery recovery, and personalized physical therapy.",
-  phone: "+91 98765 43210",
+  phone: "+91 XXXXX XXXXX",
   email: "care@physiocareclinic.in",
   address: "2nd Floor, Wellness Plaza, Gomti Nagar, Lucknow, UP 226010",
   hours: [
