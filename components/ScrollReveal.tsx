@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 interface ScrollRevealProps {
   children: React.ReactNode;
-  delay?: number; // milliseconds mein delay (e.g., 100, 200)
+  delay?: number; 
 }
 
 export default function ScrollReveal({
@@ -19,10 +19,10 @@ export default function ScrollReveal({
       ([entry]) => {
         if (entry.isIntersecting) {
           setIsVisible(true);
-          observer.disconnect(); // Ek baar dikhne ke baad dubara hide nahi hoga
+          observer.disconnect(); 
         }
       },
-      { threshold: 0.12 }, // Jab section 12% screen par aayega tab animate hoga
+      { threshold: 0.12 }, 
     );
 
     if (ref.current) {
